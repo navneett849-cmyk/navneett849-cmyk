@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=navneett849-cmyk&layout=compact&theme=tokyonight"/>
+</p>
 
-<!--
-**navneett849-cmyk/navneett849-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔥 Contribution Streak
 
-Here are some ideas to get you started:
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=navneett849-cmyk&theme=tokyonight"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/navneett849-cmyk
+- LinkedIn: https://linkedin.com/in/navneet-tiwari-64509b405/
+
+---
+
+<p align="center">
+<b>Keep Learning | Keep Building | Keep Growing 🚀</b>
+</p>
+
+
+Step 3: Save changes
